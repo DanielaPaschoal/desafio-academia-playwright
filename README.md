@@ -12,6 +12,7 @@ Testes automatizados da plataforma [Testa aí QA](https://projeto-front-automaca
 
 Para ver o navegador abrindo: `npm run test:headed`
 Para rodar só uma tag: `npm test -- --grep "@login"`
+Para abir o site: `npx playwright codegen *LINK*`
 
 
 ##  Repositorio Git Hub
@@ -21,7 +22,7 @@ Fazer uma única vez, num repositório novo (ainda não configurado):
 2. Verifique a situação dos arquivos que estão subindo: `git status`
 3. Prepara os arquivos para o commit: `git add .`
 4. Registre a alteração: `git commit -m "Projeto da academia: Desafio"`
-5. Conecta o repositorio local a do Github: `git remote add origin https://github.com/DanielaPaschoal/desafio-academia-playwright.git`
+5. Conecta o repositorio local a do Github: `git remote add origin https://github.com/USUARIO/Nome-do-Repositorio.git`
 6. Renomeia a branch para main: `git branch -M main`
 7. Envia o commit para o GitHub: `git push -u origin main`
 
