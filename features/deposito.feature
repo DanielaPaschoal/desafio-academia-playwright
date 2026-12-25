@@ -13,7 +13,7 @@ Funcionalidade: Deposito de 100 no Banco QA
     E deposito 100
     Então vejo a mensagem "Saldo adicionado com sucesso."
   
-  @desafio2
+  
   Cenário: Deposito pela API
     Dado que fiz o login com o usuário do arquivo .env pela API
     Quando deposito 100 pela API
